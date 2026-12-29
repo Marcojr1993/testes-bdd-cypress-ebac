@@ -1,0 +1,14 @@
+{
+  "name": "testes-bdd-ebac-shop",
+  "version": "1.0.0",
+  "description": "Exercício módulo 22 - BDD com Cypress, Gherkin e Cucumber na EBAC-SHOP",
+  "scripts": {
+    "test": "cypress run",
+    "cypress:open": "cypress open"
+  },
+  "devDependencies": {
+    "@badeball/cypress-cucumber-preprocessor": "^20.0.0",
+    "@bahmutov/cypress-esbuild-preprocessor": "^2.2.0",
+    "cypress": "^13.0.0"
+  }
+}
